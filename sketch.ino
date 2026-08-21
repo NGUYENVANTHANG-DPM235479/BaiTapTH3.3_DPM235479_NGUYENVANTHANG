@@ -1,0 +1,16 @@
+const int kPinButton1 = 2;
+const int kPinLed = 9;
+
+void setup() {
+  pinMode(kPinButton1, INPUT);
+  digitalWrite(kPinButton1, HIGH); // kích hoạt điện trở treo nội bộ (pull-up)
+  pinMode(kPinLed, OUTPUT);
+}
+
+void loop() {
+  if (digitalRead(kPinButton1) == LOW) {
+    digitalWrite(kPinLed, HIGH);
+  } else {
+    digitalWrite(kPinLed, LOW);
+  }
+}
